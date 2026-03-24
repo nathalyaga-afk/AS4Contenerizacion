@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Dataset - Serverless App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Visualización de Estudiantes</h1>
+    <p>Aplicación web serverless con Google Cloud / Firebase</p>
+
+    <div class="panel">
+      <h2>Búsqueda por ID principal</h2>
+      <input type="number" id="studentIdInput" placeholder="Ej: 1" />
+      <button onclick="buscarPorId()">Buscar por ID</button>
+    </div>
+
+    <div class="panel">
+      <h2>Búsqueda por ID del documento</h2>
+      <input type="text" id="codigoInput" placeholder="Ej: ID del documento Firestore" />
+      <button onclick="buscarPorCodigo()">Buscar por código</button>
+    </div>
+
+    <div class="panel">
+      <h2>Listado general</h2>
+      <button onclick="listarStudents()">Cargar estudiantes</button>
+    </div>
+
+    <div class="panel">
+      <h2>Tarjetas</h2>
+      <div id="cards" class="cards"></div>
+    </div>
+
+    <div class="panel">
+      <h2>Tabla</h2>
+      <table id="tabla">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Género</th>
+            <th>Edad</th>
+            <th>GPA</th>
+            <th>Major</th>
+            <th>Dominio</th>
+            <th>Código</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <div class="panel">
+      <h2>Gráfica simple GPA</h2>
+      <canvas id="chart" width="800" height="300"></canvas>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
